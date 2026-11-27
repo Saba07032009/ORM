@@ -44,6 +44,6 @@ class EmployeeAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-11-26 181243.png>)
+![alt text](<Screenshot 2026-11-27 123921.png>)
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
